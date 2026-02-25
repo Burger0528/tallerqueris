@@ -1,4 +1,4 @@
-# 📘 CONSULTAS BASE DE DATOS TIENDA
+# CONSULTAS BASE DE DATOS TIENDA
 
 ====================================================
 1️CONSULTAS BÁSICAS
